@@ -11,7 +11,7 @@ from attack_animation import AttackAnimation, AttackType
 
 SCREEN_WIDTH = 1200
 SCREEN_HEIGHT = 720
-SCREEN_TITLE = "Roche, papier, ciseaux"
+SCREEN_TITLE = "roche, papier, ciseaux"
 
 
 class MyGame(arcade.Window):
