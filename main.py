@@ -71,7 +71,7 @@ class MyGame(arcade.Window):
             if len(self.computer_choice_list) > 0:
                 p_text = self.player_attack_type.name
                 c_text = self.computer_choice_list[0].attack_type.name
-                arcade.draw_text(f"Joueur: {p_text} | Ordinateur: {c_text}", 600, 500, arcade.color.YELLOW, 25,
+                arcade.draw_text(f"Joueur: {p_text} / Ordinateur: {c_text}", 600, 500, arcade.color.YELLOW, 25,
                                  anchor_x="center")
 
             msg = "Appuyer sur 'ESPACE' pour continuer" if self.game_state == GameState.ROUND_DONE else "Appuyer sur 'ESPACE' pour recommencer"
